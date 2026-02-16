@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luzia, Vamos Reativar Sua Loja? 💙</title>
+    <meta name="description" content="Proposta especial para reativar sua loja Shopify com SEO e Facebook Ads">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            line-height: 1.6;
+            color: #1a202c;
+            background: #ffffff;
+            overflow-x: hidden;
+        }
+
+        .top-banner {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+            padding: 18px 20px;
+            font-size: clamp(12px, 3.5vw, 14px);
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #f7fafc 0%, #edf2f7 100%);
+            padding: clamp(50px, 10vw, 80px) 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '💙';
+            position: absolute;
+            font-size: clamp(150px, 30vw, 300px);
+            opacity: 0.05;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .greeting {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-size: clamp(14px, 3.5vw, 16px);
+            font-weight: 700;
+            margin-bottom: 25px;
+            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+            position: relative;
+            z-index: 1;
+        }
+
+        h1 {
+            font-size: clamp(28px, 6vw, 42px);
+            font-weight: 900;
+            color: #1a202c;
+            margin-bottom: 20px;
+            line-height: 1.2;
+            letter-spacing: -1px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-subtitle {
+            font-size: clamp(16px, 4vw, 20px);
+            color: #4a5568;
+            margin-bottom: 30px;
+            line-height: 1.6;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .empathy-box {
+            background: white;
+            border-left: 5px solid #667eea;
+            padding: clamp(20px, 4vw, 30px);
+            margin: 40px auto;
+            max-width: 700px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.1);
+            position: relative;
+            z-index: 1;
+        }
+
+        .empathy-box p {
+            font-size: clamp(15px, 3.5vw, 17px);
+            color: #2d3748;
+            line-height: 1.8;
+            margin-bottom: 12px;
+        }
+
+        .empathy-box strong {
+            color: #667eea;
+            font-weight: 700;
+        }
+
+        .content {
+            padding: clamp(40px, 8vw, 80px) 20px;
+        }
+
+        .section {
+            margin-bottom: clamp(50px, 10vw, 80px);
+        }
+
+        .section-label {
+            display: inline-block;
+            font-size: clamp(10px, 2.5vw, 12px);
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #667eea;
+            margin-bottom: 15px;
+            background: rgba(102, 126, 234, 0.1);
+            padding: 8px 20px;
+            border-radius: 50px;
+        }
+
+        .section-title {
+            font-size: clamp(24px, 5vw, 32px);
+            font-weight: 900;
+            color: #1a202c;
+            margin-bottom: 20px;
+            line-height: 1.2;
+            letter-spacing: -0.5px;
+        }
+
+        .section-description {
+            font-size: clamp(15px, 3.5vw, 18px);
+            color: #4a5568;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        .strategy-card {
+            background: white;
+            border-radius: 16px;
+            padding: clamp(25px, 5vw, 35px);
+            margin-bottom: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            border-left: 5px solid #667eea;
+            transition: all 0.3s ease;
+        }
+
+        .strategy-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(102, 126, 234, 0.15);
+        }
+
+        .strategy-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .strategy-icon {
+            font-size: clamp(35px, 8vw, 50px);
+            flex-shrink: 0;
+        }
+
+        .strategy-title {
+            font-size: clamp(18px, 4vw, 22px);
+            font-weight: 800;
+            color: #1a202c;
+            line-height: 1.2;
+        }
+
+        .strategy-description {
+            font-size: clamp(14px, 3.5vw, 16px);
+            color: #4a5568;
+            line-height: 1.7;
+            margin-left: clamp(50px, 12vw, 65px);
+        }
+
+        .seo-explainer {
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+            border: 3px solid #0ea5e9;
+            border-radius: 16px;
+            padding: clamp(25px, 5vw, 35px);
+            margin: 30px 0;
+        }
+
+        .seo-explainer h3 {
+            font-size: clamp(18px, 4.5vw, 22px);
+            color: #0c4a6e;
+            margin-bottom: 15px;
+            font-weight: 800;
+        }
+
+        .seo-explainer p {
+            font-size: clamp(14px, 3.5vw, 16px);
+            color: #334155;
+            line-height: 1.8;
+            margin-bottom: 10px;
+        }
+
+        .why-box {
+            background: rgba(16, 185, 129, 0.1);
+            border-left: 4px solid #10b981;
+            padding: clamp(15px, 3vw, 20px);
+            border-radius: 10px;
+            margin-top: 15px;
+        }
+
+        .why-box strong {
+            color: #065f46;
+            font-size: clamp(14px, 3.5vw, 15px);
+        }
+
+        .why-box p {
+            color: #065f46;
+            margin: 0;
+        }
+
+        .price-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: clamp(40px, 8vw, 60px) clamp(25px, 5vw, 40px);
+            border-radius: 20px;
+            text-align: center;
+            margin: clamp(40px, 8vw, 60px) 0;
+            box-shadow: 0 20px 50px rgba(102, 126, 234, 0.3);
+        }
+
+        .price-section h3 {
+            font-size: clamp(20px, 5vw, 28px);
+            margin-bottom: 15px;
+            font-weight: 800;
+        }
+
+        .price {
+            font-size: clamp(40px, 10vw, 60px);
+            font-weight: 900;
+            margin: 20px 0;
+            line-height: 1;
+            text-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .payment-options {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            padding: clamp(20px, 4vw, 30px);
+            border-radius: 15px;
+            margin-top: 25px;
+        }
+
+        .payment-options h4 {
+            font-size: clamp(16px, 4vw, 20px);
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .payment-option {
+            background: rgba(255, 255, 255, 0.2);
+            padding: clamp(12px, 3vw, 15px);
+            border-radius: 10px;
+            margin-bottom: 12px;
+            font-size: clamp(14px, 3.5vw, 16px);
+            font-weight: 600;
+        }
+
+        .includes-list {
+            background: white;
+            border-radius: 16px;
+            padding: clamp(25px, 5vw, 35px);
+            margin: 30px 0;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        }
+
+        .includes-list h3 {
+            font-size: clamp(20px, 5vw, 24px);
+            color: #667eea;
+            margin-bottom: 20px;
+            font-weight: 800;
+            text-align: center;
+        }
+
+        .includes-list ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .includes-list li {
+            padding: clamp(10px, 2vw, 12px) 0;
+            font-size: clamp(14px, 3.5vw, 16px);
+            color: #2d3748;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .includes-list li:last-child {
+            border-bottom: none;
+        }
+
+        .includes-list li::before {
+            content: "✓";
+            color: #10b981;
+            font-weight: 900;
+            font-size: clamp(18px, 4vw, 20px);
+            flex-shrink: 0;
+        }
+
+        .cta-section {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            color: white;
+            padding: clamp(40px, 8vw, 60px) clamp(25px, 5vw, 40px);
+            border-radius: 20px;
+            text-align: center;
+            margin: clamp(40px, 8vw, 60px) 0;
+            box-shadow: 0 20px 50px rgba(16, 185, 129, 0.3);
+        }
+
+        .cta-section h2 {
+            font-size: clamp(24px, 6vw, 36px);
+            font-weight: 900;
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+
+        .cta-section p {
+            font-size: clamp(15px, 3.5vw, 18px);
+            margin-bottom: 30px;
+            line-height: 1.6;
+            opacity: 0.95;
+        }
+
+        .btn-cta {
+            display: inline-block;
+            background: white;
+            color: #059669;
+            padding: clamp(15px, 3vw, 20px) clamp(35px, 7vw, 50px);
+            border-radius: 50px;
+            font-weight: 800;
+            font-size: clamp(16px, 4vw, 20px);
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .btn-cta:hover {
+            transform: scale(1.05);
+            box-shadow: 0 20px 45px rgba(0, 0, 0, 0.3);
+        }
+
+        .footer {
+            background: #1a202c;
+            color: white;
+            padding: clamp(40px, 8vw, 60px) 20px;
+            text-align: center;
+        }
+
+        .footer-name {
+            font-size: clamp(20px, 5vw, 28px);
+            font-weight: 800;
+            margin-bottom: 10px;
+            color: #667eea;
+        }
+
+        .footer-message {
+            font-size: clamp(15px, 3.5vw, 18px);
+            opacity: 0.9;
+            line-height: 1.6;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .heart-divider {
+            text-align: center;
+            margin: clamp(40px, 8vw, 60px) 0;
+            font-size: clamp(30px, 6vw, 40px);
+            opacity: 0.3;
+        }
+
+        .reconnection-box {
+            background: linear-gradient(135deg, #fff5f7 0%, #ffe4e9 100%);
+            border: 3px solid #f687b3;
+            border-radius: 16px;
+            padding: clamp(25px, 5vw, 35px);
+            margin: clamp(30px, 6vw, 40px) 0;
+            box-shadow: 0 10px 30px rgba(246, 135, 179, 0.15);
+        }
+
+        .reconnection-box h3 {
+            font-size: clamp(18px, 4.5vw, 22px);
+            color: #c13584;
+            margin-bottom: 15px;
+            font-weight: 800;
+        }
+
+        .reconnection-box p {
+            font-size: clamp(14px, 3.5vw, 16px);
+            color: #702459;
+            line-height: 1.8;
+            margin-bottom: 10px;
+        }
+
+        /* Responsividade extra para telas muito pequenas */
+        @media (max-width: 380px) {
+            .strategy-description {
+                margin-left: 0;
+                margin-top: 10px;
+            }
+            
+            .strategy-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+
+        /* Otimização para tablets */
+        @media (min-width: 768px) and (max-width: 1024px) {
+            .container {
+                max-width: 750px;
+            }
+        }
+
+        /* Otimização para impressão */
+        @media print {
+            .top-banner,
+            .btn-cta {
+                display: none;
+            }
+            
+            body {
+                color: #000;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="top-banner">
+        💙 Proposta Especial • Feita com Carinho para Luzia
+    </div>
+
+    <div class="hero">
+        <div class="greeting">Oi Luzia! 👋</div>
+        <h1>Lembra da Sua Loja? Ela Está Esperando Por Você! 💙</h1>
+        <p class="hero-subtitle">Sei que a vida está corrida com tudo que você tem nas mãos... mas e se eu te dissesse que sua loja pode trabalhar PRA VOCÊ, sem você precisar mexer nela todo dia?</p>
+        
+        <div class="empathy-box">
+            <p><strong>Sei exatamente como você está se sentindo...</strong></p>
+            <p>Criamos aquela loja linda há mais de 6 meses. Você estava empolgada, cheia de planos. Mas aí a vida aconteceu - seu sogro se machucou, você está cuidando de três pessoas, apareceram gatinhos na porta... e a loja ficou lá, parada.</p>
+            <p style="margin-bottom: 0;"><strong>Não é culpa sua, Luzia.</strong> Mas sabe o que dói? É que a loja AINDA ESTÁ PAGANDO mensalidade da Shopify sem dar retorno nenhum. É dinheiro saindo todo mês sem nada entrando. 😔</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="content">
+            <div class="reconnection-box">
+                <h3>💭 Por Que Estou Te Mandando Esta Proposta Agora?</h3>
+                <p>Lembra daquela proposta que eu te enviei antes? Era completa, com mentoria e gestão... mas olhando pra sua situação AGORA, percebi uma coisa:</p>
+                <p><strong>Você não precisa de algo mega complexo. Você precisa de algo SIMPLES que funcione.</strong></p>
+                <p style="margin-bottom: 0;">Algo que faça a loja começar a gerar resultado SEM você ter que gastar horas aprendendo ou fazendo tudo sozinha. Por isso fiz esta proposta DIFERENTE - mais enxuta, mais direta, focada no que REALMENTE importa agora: <strong>fazer sua loja vender!</strong></p>
+            </div>
+
+            <div class="section">
+                <span class="section-label">A SOLUÇÃO PARA VOCÊ</span>
+                <h2 class="section-title">Vou Reativar Sua Loja e Fazer Ela Trabalhar Por Você</h2>
+                <p class="section-description">Imagina acordar e ter notificações de vendas no celular? Não é sonho. É o que vou construir pra você usando duas estratégias poderosas:</p>
+
+                <div class="strategy-card">
+                    <div class="strategy-header">
+                        <div class="strategy-icon">🔍</div>
+                        <div class="strategy-title">1. SEO - Aparecer no Google (Tráfego GRÁTIS)</div>
+                    </div>
+                    <div class="strategy-description">
+                        Vou otimizar sua loja para que quando alguém procurar seus produtos no Google, SUA LOJA apareça. Exemplo: alguém pesquisa "bolsa feminina couro" → sua loja aparece → pessoa entra → compra. Simples assim!
+                    </div>
+                </div>
+
+                <div class="seo-explainer">
+                    <h3>🤔 Mas o que é SEO afinal?</h3>
+                    <p><strong>SEO é fazer sua loja aparecer no Google de graça!</strong></p>
+                    <p>Sabe quando você pesquisa algo no Google e aparecem várias lojas? Isso é SEO. Eu vou configurar sua loja com as palavras certas, títulos otimizados e descrições estratégicas para o Google "gostar" da sua loja e mostrar ela pras pessoas.</p>
+                    
+                    <div class="why-box">
+                        <strong>Por que fazer?</strong>
+                        <p>Porque é TRÁFEGO GRATUITO! Você não paga nada por cada pessoa que entra na loja vindo do Google. E uma vez otimizado, continua trazendo visitantes mês após mês automaticamente! 🎯</p>
+                    </div>
+                </div>
+
+                <div class="strategy-card">
+                    <div class="strategy-header">
+                        <div class="strategy-icon">📱</div>
+                        <div class="strategy-title">2. Facebook Ads - Vendas Rápidas e Consistentes</div>
+                    </div>
+                    <div class="strategy-description">
+                        Vou criar e gerenciar campanhas no Facebook/Instagram direcionadas para quem TEM PERFIL DE COMPRAR seus produtos. Aqui é onde a mágica acontece: você investe, eu gerencio, e as vendas começam a entrar!
+                    </div>
+                </div>
+
+                <div class="seo-explainer" style="background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%); border-color: #f59e0b;">
+                    <h3 style="color: #92400e;">💡 Mas por que anúncios pagos se já tem o SEO?</h3>
+                    <p style="color: #78350f;"><strong>Porque SEO demora um pouco para engatar (é médio/longo prazo).</strong></p>
+                    <p style="color: #78350f;">Enquanto o Google vai conhecendo e rankeando sua loja, os anúncios JÁ TRAZEM VENDAS na primeira semana! É o que faz você ter resultado rápido enquanto constrói uma base sólida com SEO.</p>
+                    
+                    <div class="why-box" style="background: rgba(146, 64, 14, 0.1); border-color: #c2410c;">
+                        <strong style="color: #78350f;">Por que fazer?</strong>
+                        <p style="color: #78350f;">Porque você CONTROLA quem vê seu produto! Eu crio campanhas certeiras para pessoas que realmente compram online. É investimento que retorna em vendas quando bem feito! 💰</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="heart-divider">• • • 💙 • • •</div>
+
+            <div class="section">
+                <span class="section-label">RESUMO SIMPLES</span>
+                <h2 class="section-title">As Duas Estratégias Funcionam Juntas:</h2>
+                
+                <div style="background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border: 3px solid #10b981; border-radius: 16px; padding: clamp(25px, 5vw, 35px); margin: 25px 0;">
+                    <p style="font-size: clamp(15px, 3.5vw, 17px); color: #065f46; line-height: 1.9; margin-bottom: 15px;">
+                        <strong style="font-size: clamp(16px, 4vw, 18px);">✓ SEO:</strong> Tráfego grátis e constante (começa devagar, mas NUNCA PARA de trazer visitantes)
+                    </p>
+                    <p style="font-size: clamp(15px, 3.5vw, 17px); color: #065f46; line-height: 1.9; margin: 0;">
+                        <strong style="font-size: clamp(16px, 4vw, 18px);">✓ Facebook Ads:</strong> Vendas rápidas e previsíveis (você sabe quanto investir e quanto pode ganhar)
+                    </p>
+                </div>
+
+                <p class="section-description" style="text-align: center; font-weight: 600; color: #1a202c;">
+                    Juntos = Sua loja VENDENDO enquanto você cuida da sua família! 💪
+                </p>
+            </div>
+
+            <div class="price-section">
+                <h3>💰 INVESTIMENTO</h3>
+                <div class="price">R$ 2.000</div>
+                
+                <div class="payment-options">
+                    <h4>Você Escolhe Como Pagar:</h4>
+                    <div class="payment-option">✓ 4x de R$ 500 (a cada 15 dias)</div>
+                    <p style="font-size: clamp(13px, 3vw, 14px); margin-top: 15px; opacity: 0.9;">
+                        1ª parcela: ao começar<br>
+                        2ª parcela: 15 dias depois<br>
+                        3ª parcela: 30 dias depois<br>
+                        4ª parcela: 45 dias depois
+                    </p>
+                </div>
+            </div>
+
+            <div class="includes-list">
+                <h3>✅ O QUE ESTÁ INCLUSO</h3>
+                <ul>
+                    <li>Otimização completa de SEO da sua loja</li>
+                    <li>Configuração profissional do Facebook Ads</li>
+                    <li>Criação e gestão das campanhas de anúncios</li>
+                    <li>Acompanhamento semanal dos resultados</li>
+                    <li>Ajustes constantes para melhorar vendas</li>
+                    <li>Suporte direto comigo via WhatsApp</li>
+                </ul>
+            </div>
+
+            <div style="background: linear-gradient(135deg, #fff9e6 0%, #fff5d6 100%); border: 3px solid #ffd700; border-left: 6px solid #ff6600; border-radius: 15px; padding: clamp(20px, 4vw, 30px); margin: clamp(30px, 6vw, 40px) 0; box-shadow: 0 10px 25px rgba(255, 215, 0, 0.15);">
+                <h4 style="color: #ff6600; font-size: clamp(16px, 4vw, 20px); margin-bottom: 15px; font-weight: 800;">⚠️ MUITO IMPORTANTE - Leia Com Atenção!</h4>
+                <p style="font-size: clamp(14px, 3.5vw, 15px); color: #666; line-height: 1.8; margin-bottom: 12px;">
+                    <strong>Sobre os anúncios no Facebook/Instagram:</strong> O valor de R$ 2.000 é apenas pelo MEU TRABALHO de criar, configurar e gerenciar tudo. O dinheiro que vai pro Facebook (pra eles mostrarem seus anúncios) é <mark style="background: #ff6600; color: white; padding: 2px 6px; border-radius: 4px; font-weight: 800;">100% POR SUA CONTA</mark> e <mark style="background: #ff6600; color: white; padding: 2px 6px; border-radius: 4px; font-weight: 800;">NÃO ESTÁ INCLUÍDO</mark> nesses R$ 2.000.
+                </p>
+                <p style="font-size: clamp(14px, 3.5vw, 15px); color: #666; line-height: 1.8; margin-bottom: 15px;">
+                    <strong>Quanto você precisa ter disponível?</strong> O dinheiro dos anúncios você paga direto pro Facebook, não pra mim. Você vai precisar de um cartão de crédito para cadastrar na plataforma deles.
+                </p>
+                <div style="background: rgba(255, 102, 0, 0.1); border: 2px solid #ff6600; border-radius: 10px; padding: clamp(15px, 3vw, 20px); margin-top: 15px;">
+                    <p style="font-size: clamp(15px, 3.5vw, 16px); color: #ff6600; line-height: 1.8; margin: 0; font-weight: 700; text-align: center;">
+                        💰 <mark style="background: #ff6600; color: white; padding: 3px 8px; border-radius: 4px; font-weight: 900;">SUGESTÃO:</mark> Tenha pelo menos <mark style="background: #ff6600; color: white; padding: 3px 8px; border-radius: 4px; font-weight: 900;">R$ 1.500</mark> disponíveis para investir em anúncios no primeiro mês. Assim conseguimos testar bem e encontrar o que funciona melhor para sua loja! 📈
+                    </p>
+                </div>
+            </div>
+
+            <div class="cta-section">
+                <h2>Luzia, Vamos Fazer Isso Juntos? 🚀</h2>
+                <p>Sua loja NÃO precisa ficar parada pagando mensalidade sem dar retorno. Mesmo com tudo que você tem pra cuidar, podemos fazer ela trabalhar e gerar renda pra você!</p>
+                <a href="https://wa.me/5511994091525?text=Oi%20André!%20Vi%20a%20proposta%20e%20quero%20reativar%20minha%20loja!" class="btn-cta">Quero Começar Agora! 💙</a>
+            </div>
+
+            <div style="background: white; border-radius: 16px; padding: clamp(30px, 6vw, 40px); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); text-align: center; margin: clamp(40px, 8vw, 60px) 0;">
+                <h3 style="font-size: clamp(20px, 5vw, 26px); color: #667eea; margin-bottom: 20px; font-weight: 800;">📋 Próximos Passos (Super Simples!)</h3>
+                
+                <div style="text-align: left; max-width: 600px; margin: 0 auto;">
+                    <div style="margin-bottom: 20px; padding-left: 50px; position: relative;">
+                        <span style="position: absolute; left: 0; font-size: clamp(30px, 6vw, 35px);">1️⃣</span>
+                        <strong style="font-size: clamp(15px, 3.5vw, 17px); color: #1a202c; display: block; margin-bottom: 5px;">Me Chama no WhatsApp</strong>
+                        <p style="font-size: clamp(14px, 3vw, 15px); color: #4a5568; margin: 0; line-height: 1.6;">Manda uma mensagem dizendo "Vi a proposta e quero reativar minha loja!"</p>
+                    </div>
+                    
+                    <div style="margin-bottom: 20px; padding-left: 50px; position: relative;">
+                        <span style="position: absolute; left: 0; font-size: clamp(30px, 6vw, 35px);">2️⃣</span>
+                        <strong style="font-size: clamp(15px, 3.5vw, 17px); color: #1a202c; display: block; margin-bottom: 5px;">Conversamos Rapidinho</strong>
+                        <p style="font-size: clamp(14px, 3vw, 15px); color: #4a5568; margin: 0; line-height: 1.6;">Tiramos qualquer dúvida que você tiver e eu te explico tudo direitinho</p>
+                    </div>
+                    
+                    <div style="margin-bottom: 20px; padding-left: 50px; position: relative;">
+                        <span style="position: absolute; left: 0; font-size: clamp(30px, 6vw, 35px);">3️⃣</span>
+                        <strong style="font-size: clamp(15px, 3.5vw, 17px); color: #1a202c; display: block; margin-bottom: 5px;">Você Faz o 1º Pagamento</strong>
+                        <p style="font-size: clamp(14px, 3vw, 15px); color: #4a5568; margin: 0; line-height: 1.6;">Primeira parcela de R$ 500 pra gente começar o trabalho</p>
+                    </div>
+                    
+                    <div style="padding-left: 50px; position: relative;">
+                        <span style="position: absolute; left: 0; font-size: clamp(30px, 6vw, 35px);">4️⃣</span>
+                        <strong style="font-size: clamp(15px, 3.5vw, 17px); color: #1a202c; display: block; margin-bottom: 5px;">EU Começo a Trabalhar!</strong>
+                        <p style="font-size: clamp(14px, 3vw, 15px); color: #4a5568; margin: 0; line-height: 1.6;">Otimizo tudo, configuro os anúncios e faço sua loja começar a vender! 🎉</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="footer-name">André - Seu Parceiro de Sucesso 💙</div>
+        <p class="footer-message">Luzia, você não está sozinha nisso. Vamos fazer sua loja dar certo juntos! Mesmo com tudo que você tem pra cuidar, podemos fazer isso acontecer. ✨</p>
+        <p style="margin-top: 20px; font-size: clamp(14px, 3vw, 16px); opacity: 0.8; font-style: italic;">"Sua loja merece uma segunda chance - e você merece ver ela dando resultado!"</p>
+    </div>
+</body>
+</html>
